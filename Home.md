@@ -1,39 +1,17 @@
 # Documentación oficial del sistema de adquisición de LAGO #
 
-<!--<img src="media/swgo_logo-textL.png" width="600" height="400">-->
 ![Image](media/lago-logo-90.png "Logo LAGO")
 
-## ¿Qué es LAGO? ##
+## Introducción ##
 
-<!--It will be the hardware interface between the sensors for the [SWGO](https://www.swgo.org) project and the real world.-->
+En este documento se detallan los pasos, configuraciones y/o instalaciones necesarias para que
+funcione el nuevo sistema de adquisición de datos de LAGO en la placa RedPitaya (RP).
 
-El potencial científico de un detector de rayos gamma en tierra de amplio campo
-de visión y un ciclo de trabajo muy alto ha sido demostrado por los instrumentos
-de generación actual HAWC y ARGO y será ampliado en el hemisferio norte por
-LHAASO. No existe tal instrumento en el hemisferio sur, donde existe un gran
-potencial para el mapeo de emisiones a gran escala, así como para proporcionar
-acceso al cielo completo de fenómenos transitorios y variables de múltiples
-longitudes de onda y mensajeros múltiples. El acceso al Centro Galáctico y
-complementario con la instalación principal CTA-South son motivaciones clave
-para un observatorio de rayos gamma en el sur. También hay un potencial
-significativo para los estudios de rayos cósmicos, incluida la anisotropía.
-
-El concepto compartido para el futuro observatorio es el siguiente
-
-* Un observatorio de rayos gamma basado en la detección de partículas a nivel
-  del suelo, con un ciclo de trabajo cercano al 100% y un campo de visión
-  del orden de estéreo-radianes.
-* Ubicado en América del Sur a una latitud entre 10 y 30 grados al sur.
-* A una altitud de 4.4 km o más.
-* Cubriendo un rango de energía de cientos de GeV a cientos de TeV.
-* Basado principalmente en unidades de detección de agua Cherenkov.
-* Con un núcleo detector de alto factor de llenado con un área considerablemente
-  más grande que HAWC y una sensibilidad significativamente mejor, y una matriz
-  externa de baja densidad.
-
-Más información puede encontrarse en la [página de proyecto SWGO](https://www.swgo.org).
-
-![Esquema SWGO](media/swgo_pressimages_detector_light_tank_small.jpg "Esquema del detector SWGO")***Figura 1. Esquema conceptual del detector SWGO***
+## El ecosistema LAGO ##
+El ecosistema LAGO consiste en un [repositorio git](https://github.com/lagoproject/rp_ecosystem) 
+que contiene el código fuente, tanto VHDL como C, de los proyectos, ip-cores, ejemplos de uso y 
+pruebas en general realizados para el nuevo sistema de adquisición de datos del Proyecto LAGO.
+Existen cuatro branches dentro del repositorio:
 
 
 - [Adquisición](adquisicion)
