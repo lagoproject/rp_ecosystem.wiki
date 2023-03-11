@@ -1,9 +1,9 @@
 # Documentación oficial del sistema de adquisición de LAGO #
 
 <!--<img src="media/swgo_logo-textL.png" width="600" height="400">-->
-![Image](media/lagologo.png "Logo LAGO")
+![Image](media/lago-logo-90.png "Logo LAGO")
 
-## ¿Qué es SWGO? ##
+## ¿Qué es LAGO? ##
 
 <!--It will be the hardware interface between the sensors for the [SWGO](https://www.swgo.org) project and the real world.-->
 
