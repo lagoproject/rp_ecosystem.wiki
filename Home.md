@@ -1,7 +1,7 @@
-# Home del Proyecto SWGO, filial Argentina #
+# Documentación oficial del sistema de adquisición de LAGO #
 
 <!--<img src="media/swgo_logo-textL.png" width="600" height="400">-->
-![Image](media/swgo_logo-textL.png "Logo SWGO")
+![Image](media/lagologo.png "Logo LAGO")
 
 ## ¿Qué es SWGO? ##
 
